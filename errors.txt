@@ -1,0 +1,2174 @@
+
+[ERROR] COMPILATION 
+ERROR : 
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/SecurityLogService.ja
+va:[56,52] cannot 
+find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/SecurityLogService.ja
+va:[60,80] cannot 
+find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/SecurityLogService.ja
+va:[66,47] cannot 
+find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/SecurityLogService.ja
+va:[67,32] cannot 
+find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/SecurityLogService.ja
+va:[72,79] cannot 
+find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuditService.java:[47
+,40] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuditService.java:[11
+2,22] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuditService.java:[11
+3,21] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[36,
+52] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[42,
+49] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[47,
+25] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[48,
+34] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[49,
+61] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[55,
+50] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[55,
+64] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[55,
+84] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[57,
+43] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[57,
+63] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[59,
+28] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[61,
+29] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[62,
+31] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[63,
+27] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[70,
+58] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[74,
+77] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[79,
+17] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[81,
+63] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[81,
+83] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[87,
+45] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[87,
+65] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[89,
+53] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[89,
+73] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[91,
+61] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[91,
+75] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[96,
+42] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[96,
+62] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[98,
+50] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[98,
+64] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[98,
+84] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[100
+,28] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[102
+,29] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[103
+,31] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[104
+,27] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[105
+,29] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[106
+,46] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/control
+ler/UserController.jav
+a:[31,54] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[31,
+13] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[32,
+32] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[33,
+13] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[44,
+28] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[45,
+31] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[46,
+27] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[47,
+32] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[48,
+33] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[49,
+33] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[50,
+32] cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/securit
+y/UserDetailsServiceIm
+pl.java:[28,31] 
+cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/securit
+y/UserDetailsServiceIm
+pl.java:[29,31] 
+cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/securit
+y/UserDetailsServiceIm
+pl.java:[30,79] 
+cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/securit
+y/UserDetailsServiceIm
+pl.java:[31,36] 
+cannot find symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AdminService.java:[52
+,17] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AdminService.java:[53
+,17] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AdminService.java:[54
+,17] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+56,52] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+58,59] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+58,89] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+65,45] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+69,28] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+75,35] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+77,83] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+78,28] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+85,56] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+87,71] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+88,28] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+90,38] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+91,73] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+99,34] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+100,53] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+102,19] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+111,20] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+111,60] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+112,69] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+115,34] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+116,35] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+119,42] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+120,35] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+121,35] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+122,31] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+131,46] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+131,80] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+133,34] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+145,19] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+145,34] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+146,18] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+149,45] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+149,71] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+166,64] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+167,80] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+170,21] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+175,21] cannot find 
+symbol
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+180,72] cannot find 
+symbol
+[ERROR] Failed to 
+execute goal org.apach
+e.maven.plugins:maven-
+compiler-plugin:3.11.0
+:compile 
+(default-compile) on 
+project 
+secure-messenger: 
+Compilation failure: 
+Compilation failure: 
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/SecurityLogService.ja
+va:[56,52] cannot 
+find symbol
+[ERROR]   symbol:   
+method getEventType()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.ClientSecurityEventR
+equest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/SecurityLogService.ja
+va:[60,80] cannot 
+find symbol
+[ERROR]   symbol:   
+method getEventType()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.ClientSecurityEventR
+equest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/SecurityLogService.ja
+va:[66,47] cannot 
+find symbol
+[ERROR]   symbol:   
+method 
+getDescription()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.ClientSecurityEventR
+equest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/SecurityLogService.ja
+va:[67,32] cannot 
+find symbol
+[ERROR]   symbol:   
+method 
+getRelatedMessageId()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.ClientSecurityEventR
+equest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/SecurityLogService.ja
+va:[72,79] cannot 
+find symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuditService.java:[47
+,40] cannot find 
+symbol
+[ERROR]   symbol:   
+method builder()
+[ERROR]   location: 
+class com.securecomm.m
+odel.SecurityLog
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuditService.java:[11
+2,22] cannot find 
+symbol
+[ERROR]   symbol:   
+method isLocked()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuditService.java:[11
+3,21] cannot find 
+symbol
+[ERROR]   symbol:   
+method 
+setLocked(boolean)
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[36,
+52] cannot find symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.RegisterRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[42,
+49] cannot find symbol
+[ERROR]   symbol:   
+method getRole()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.RegisterRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[47,
+25] cannot find symbol
+[ERROR]   symbol:   
+method builder()
+[ERROR]   location: 
+class com.securecomm.m
+odel.User
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[48,
+34] cannot find symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.RegisterRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[49,
+61] cannot find symbol
+[ERROR]   symbol:   
+method getPassword()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.RegisterRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[55,
+50] cannot find symbol
+[ERROR]   symbol:   
+method getId()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[55,
+64] cannot find symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[55,
+84] cannot find symbol
+[ERROR]   symbol:   
+method getRole()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[57,
+43] cannot find symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[57,
+63] cannot find symbol
+[ERROR]   symbol:   
+method getId()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[59,
+28] cannot find symbol
+[ERROR]   symbol:   
+method builder()
+[ERROR]   location: 
+class com.securecomm.d
+to.AuthResponse
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[61,
+29] cannot find symbol
+[ERROR]   symbol:   
+method getId()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[62,
+31] cannot find symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[63,
+27] cannot find symbol
+[ERROR]   symbol:   
+method getRole()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[70,
+58] cannot find symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.LoginRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[74,
+77] cannot find symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.LoginRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[79,
+17] cannot find symbol
+[ERROR]   symbol:   
+method isLocked()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[81,
+63] cannot find symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[81,
+83] cannot find symbol
+[ERROR]   symbol:   
+method getId()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[87,
+45] cannot find symbol
+[ERROR]   symbol:   
+method getPassword()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.LoginRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[87,
+65] cannot find symbol
+[ERROR]   symbol:   
+method 
+getPasswordHash()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[89,
+53] cannot find symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[89,
+73] cannot find symbol
+[ERROR]   symbol:   
+method getId()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[91,
+61] cannot find symbol
+[ERROR]   symbol:   
+method getId()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[91,
+75] cannot find symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[96,
+42] cannot find symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[96,
+62] cannot find symbol
+[ERROR]   symbol:   
+method getId()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[98,
+50] cannot find symbol
+[ERROR]   symbol:   
+method getId()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[98,
+64] cannot find symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[98,
+84] cannot find symbol
+[ERROR]   symbol:   
+method getRole()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[100
+,28] cannot find 
+symbol
+[ERROR]   symbol:   
+method builder()
+[ERROR]   location: 
+class com.securecomm.d
+to.AuthResponse
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[102
+,29] cannot find 
+symbol
+[ERROR]   symbol:   
+method getId()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[103
+,31] cannot find 
+symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[104
+,27] cannot find 
+symbol
+[ERROR]   symbol:   
+method getRole()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[105
+,29] cannot find 
+symbol
+[ERROR]   symbol:   
+method isLocked()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AuthService.java:[106
+,46] cannot find 
+symbol
+[ERROR]   symbol:   
+method isRequiresKeyRe
+generation()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/control
+ler/UserController.jav
+a:[31,54] cannot find 
+symbol
+[ERROR]   symbol:   
+method getPublicKey()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.PublicKeyRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[31,
+13] cannot find symbol
+[ERROR]   symbol:   
+method setPublicKey(ja
+va.lang.String)
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[32,
+32] cannot find symbol
+[ERROR]   symbol:   
+method getKeyVersion()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[33,
+13] cannot find symbol
+[ERROR]   symbol:   
+method 
+setKeyRevoked(boolean)
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[44,
+28] cannot find symbol
+[ERROR]   symbol:   
+method builder()
+[ERROR]   location: 
+class com.securecomm.d
+to.UserResponse
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[45,
+31] cannot find symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[46,
+27] cannot find symbol
+[ERROR]   symbol:   
+method getRole()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[47,
+32] cannot find symbol
+[ERROR]   symbol:   
+method getPublicKey()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[48,
+33] cannot find symbol
+[ERROR]   symbol:   
+method getKeyVersion()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[49,
+33] cannot find symbol
+[ERROR]   symbol:   
+method isKeyRevoked()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/UserService.java:[50,
+32] cannot find symbol
+[ERROR]   symbol:   
+method getCreatedAt()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/securit
+y/UserDetailsServiceIm
+pl.java:[28,31] 
+cannot find symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/securit
+y/UserDetailsServiceIm
+pl.java:[29,31] 
+cannot find symbol
+[ERROR]   symbol:   
+method 
+getPasswordHash()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/securit
+y/UserDetailsServiceIm
+pl.java:[30,79] 
+cannot find symbol
+[ERROR]   symbol:   
+method getRole()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/securit
+y/UserDetailsServiceIm
+pl.java:[31,36] 
+cannot find symbol
+[ERROR]   symbol:   
+method isLocked()
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AdminService.java:[52
+,17] cannot find 
+symbol
+[ERROR]   symbol:   
+method setRequiresKeyR
+egeneration(boolean)
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AdminService.java:[53
+,17] cannot find 
+symbol
+[ERROR]   symbol:   
+method 
+setKeyRevoked(boolean)
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/AdminService.java:[54
+,17] cannot find 
+symbol
+[ERROR]   symbol:   
+method setPublicKey(<n
+ulltype>)
+[ERROR]   location: 
+variable user of type 
+com.securecomm.model.U
+ser
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+56,52] cannot find 
+symbol
+[ERROR]   symbol:   
+method getNonce()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+58,59] cannot find 
+symbol
+[ERROR]   symbol:   
+method getNonce()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+58,89] cannot find 
+symbol
+[ERROR]   symbol:   
+method getMessageId()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+65,45] cannot find 
+symbol
+[ERROR]   symbol:   
+method getTimestamp()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+69,28] cannot find 
+symbol
+[ERROR]   symbol:   
+method getMessageId()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+75,35] cannot find 
+symbol
+[ERROR]   symbol:   
+method 
+getEncryptedContent()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+77,83] cannot find 
+symbol
+[ERROR]   symbol:   
+method getMessageId()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+78,28] cannot find 
+symbol
+[ERROR]   symbol:   
+method getMessageId()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+85,56] cannot find 
+symbol
+[ERROR]   symbol:   
+method getMessageId()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+87,71] cannot find 
+symbol
+[ERROR]   symbol:   
+method getMessageId()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+88,28] cannot find 
+symbol
+[ERROR]   symbol:   
+method getMessageId()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+90,38] cannot find 
+symbol
+[ERROR]   symbol:   
+method findUser(java.l
+ang.Long)
+[ERROR]   location: 
+variable userService 
+of type com.securecomm
+.service.UserService
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+91,73] cannot find 
+symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable sender of 
+type com.securecomm.mo
+del.User
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+99,34] cannot find 
+symbol
+[ERROR]   symbol:   
+method findUser(java.l
+ang.Long)
+[ERROR]   location: 
+variable userService 
+of type com.securecomm
+.service.UserService
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+100,53] cannot find 
+symbol
+[ERROR]   symbol:   
+method getReceiverId()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+102,19] cannot find 
+symbol
+[ERROR]   symbol:   
+method isKeyRevoked()
+[ERROR]   location: 
+variable sender of 
+type com.securecomm.mo
+del.User
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+111,20] cannot find 
+symbol
+[ERROR]   symbol:   
+method 
+getLifetimeMinutes()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+111,60] cannot find 
+symbol
+[ERROR]   symbol:   
+method 
+getLifetimeMinutes()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+112,69] cannot find 
+symbol
+[ERROR]   symbol:   
+method 
+getLifetimeMinutes()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+115,34] cannot find 
+symbol
+[ERROR]   symbol:   
+method builder()
+[ERROR]   location: 
+class com.securecomm.m
+odel.Message
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+116,35] cannot find 
+symbol
+[ERROR]   symbol:   
+method getMessageId()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+119,42] cannot find 
+symbol
+[ERROR]   symbol:   
+method 
+getEncryptedContent()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+120,35] cannot find 
+symbol
+[ERROR]   symbol:   
+method getSignature()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+121,35] cannot find 
+symbol
+[ERROR]   symbol:   
+method getTimestamp()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+122,31] cannot find 
+symbol
+[ERROR]   symbol:   
+method getNonce()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+131,46] cannot find 
+symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable sender of 
+type com.securecomm.mo
+del.User
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+131,80] cannot find 
+symbol
+[ERROR]   symbol:   
+method getUsername()
+[ERROR]   location: 
+variable receiver of 
+type com.securecomm.mo
+del.User
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+133,34] cannot find 
+symbol
+[ERROR]   symbol:   
+method getMessageId()
+[ERROR]   location: 
+variable request of 
+type com.securecomm.dt
+o.SendMessageRequest
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+145,19] cannot find 
+symbol
+[ERROR]   symbol:   
+method isRead()
+[ERROR]   location: 
+variable m of type com
+.securecomm.model.Mess
+age
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+145,34] cannot find 
+symbol
+[ERROR]   symbol:   
+method isExpired()
+[ERROR]   location: 
+variable m of type com
+.securecomm.model.Mess
+age
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+146,18] cannot find 
+symbol
+[ERROR]   symbol:   
+method 
+setRead(boolean)
+[ERROR]   location: 
+variable m of type com
+.securecomm.model.Mess
+age
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+149,45] cannot find 
+symbol
+[ERROR]   symbol:   
+method getMessageId()
+[ERROR]   location: 
+variable m of type com
+.securecomm.model.Mess
+age
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+149,71] cannot find 
+symbol
+[ERROR]   symbol:   
+method getMessageId()
+[ERROR]   location: 
+variable m of type com
+.securecomm.model.Mess
+age
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+166,64] cannot find 
+symbol
+[ERROR]   symbol:   
+method getMessageId()
+[ERROR]   location: 
+variable dto of type c
+om.securecomm.dto.Rese
+ndRequestDto
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+167,80] cannot find 
+symbol
+[ERROR]   symbol:   
+method getMessageId()
+[ERROR]   location: 
+variable dto of type c
+om.securecomm.dto.Rese
+ndRequestDto
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+170,21] cannot find 
+symbol
+[ERROR]   symbol:   
+method getReceiver()
+[ERROR]   location: 
+variable message of 
+type com.securecomm.mo
+del.Message
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+175,21] cannot find 
+symbol
+[ERROR]   symbol:   
+method isExpired()
+[ERROR]   location: 
+variable message of 
+type com.securecomm.mo
+del.Message
+[ERROR] /C:/Users/srik
+e/Desktop/college/PDD/
+messaging app/secure m
+essager/src/main/java/
+com/securecomm/service
+/MessageService.java:[
+180,72] cannot find 
+symbol
+[ERROR]   symbol:   
+method getMessageId()
+[ERROR]   location: 
+variable dto of type c
+om.securecomm.dto.Rese
+ndRequestDto
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the 
+full stack trace of 
+the errors, re-run 
+Maven with the -e 
+switch.
+[ERROR] Re-run Maven 
+using the -X switch 
+to enable full debug 
+logging.
+[ERROR] 
+[ERROR] For more 
+information about the 
+errors and possible 
+solutions, please 
+read the following 
+articles:
+[ERROR] [Help 1] http:
+//cwiki.apache.org/con
+fluence/display/MAVEN/
+MojoFailureException
+
+

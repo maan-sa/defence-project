@@ -1,0 +1,51 @@
+spring:
+  application:
+    name: secure-messenger
+
+  datasource:
+    # --- H2 Database Configuration (Temporary) ---
+    url: jdbc:h2:mem:securecomm;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: password
+    
+    # --- PostgreSQL Configuration (Currently Disabled) ---
+    # url: jdbc:postgresql://localhost:5432/securecomm
+    # driver-class-name: org.postgresql.Driver
+    # username: postgres
+    # password: password
+
+  jpa:
+    # --- H2 Database Configuration ---
+    database-platform: org.hibernate.dialect.H2Dialect
+    
+    # --- PostgreSQL Configuration ---
+    # database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: ${PORT:8080}
+
+jwt:
+  secret: ${JWT_SECRET:c2VjdXJlY29tbXVuaWNhdGlvbnBsYXRmb3Jta2V5c2VjcmV0MjAyNHZlcnkxbG9uZ2tleXNlY3JldA==}
+  expiration-ms: 86400000  # 24 hours
+
+security:
+  # Thresholds for suspicious activity detection
+  failed-login-threshold: 5
+  replay-attack-threshold: 3
+  signature-failure-threshold: 5
+  # Window in minutes for threshold counting
+  threshold-window-minutes: 10
+  # Message timestamp validation window in minutes
+  message-timestamp-window-minutes: 5
+
+logging:
+  level:
+    com.securecomm: INFO
+    org.springframework.security: WARN

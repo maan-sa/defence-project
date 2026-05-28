@@ -1,0 +1,34 @@
+spring:
+  application:
+    name: secure-messenger
+
+  datasource:
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;DB_CLOSE_ON_EXIT=FALSE
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: password
+
+  jpa:
+    database-platform: org.hibernate.dialect.H2Dialect
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: false
+
+server:
+  port: ${PORT:8080}
+
+jwt:
+  secret: ${JWT_SECRET:c2VjdXJlY29tbXVuaWNhdGlvbnBsYXRmb3Jta2V5c2VjcmV0MjAyNHZlcnkxbG9uZ2tleXNlY3JldA==}
+  expiration-ms: 86400000  # 24 hours
+
+security:
+  failed-login-threshold: 5
+  replay-attack-threshold: 3
+  signature-failure-threshold: 5
+  threshold-window-minutes: 10
+  message-timestamp-window-minutes: 5
+
+logging:
+  level:
+    com.securecomm: INFO
+    org.springframework.security: WARN

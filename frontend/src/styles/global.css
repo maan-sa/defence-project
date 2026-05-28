@@ -1,0 +1,206 @@
+/* Professional Military Dashboard - Global Styles */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  /* Core Palette: Command Center Dark */
+  --bg-deep: #020617;        /* Foundation background */
+  --bg-charcoal: #0f172a;    /* Panel background */
+  --bg-slate: #1e293b;      /* Hover/Active states */
+  
+  /* Military Accents */
+  --military-green: #166534; /* Success / Operational */
+  --military-green-glow: rgba(22, 101, 52, 0.4);
+  
+  /* Data / Tech Accents */
+  --cyan-primary: #06b6d4;   /* Primary Actions / Links */
+  --amber-warning: #f59e0b;  /* Non-critical alerts */
+  --crimson-alert: #9f1239;  /* Critical Security Errors */
+  
+  /* Text & Borders */
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --border-dim: rgba(148, 163, 184, 0.1);
+  --border-active: rgba(6, 182, 212, 0.5);
+  
+  /* UI Constants */
+  --sidebar-width: 260px;
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--bg-deep);
+  color: var(--text-primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden; /* Main window usually fixed scroll */
+}
+
+/* Scrollbar Customization - Military Minimalist */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-deep);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--bg-slate);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+/* Global Typography */
+h1, h2, h3, h4 {
+  font-weight: 600;
+  letter-spacing: -0.025em;
+}
+
+.mono {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.9em;
+  letter-spacing: -0.01em;
+}
+
+/* Reusable Components */
+
+.command-panel {
+  background-color: var(--bg-charcoal);
+  border: 1px solid var(--border-dim);
+  border-radius: 8px;
+  backdrop-filter: blur(8px);
+}
+
+.glow-border {
+  border-color: var(--border-active);
+  box-shadow: 0 0 15px rgba(6, 182, 212, 0.1);
+}
+
+button {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 0.925rem;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid transparent;
+}
+
+button.primary {
+  background-color: var(--cyan-primary);
+  color: var(--bg-deep);
+}
+
+button.primary:hover {
+  background-color: #22d3ee;
+  transform: translateY(-1px);
+}
+
+button.secondary {
+  background-color: transparent;
+  border: 1px solid var(--border-dim);
+  color: var(--text-primary);
+}
+
+button.secondary:hover {
+  background-color: var(--bg-slate);
+  border-color: var(--text-secondary);
+}
+
+button.danger {
+  background-color: var(--crimson-alert);
+  color: white;
+}
+
+button.icon {
+  padding: 0.5rem;
+  background: transparent;
+  color: var(--text-secondary);
+}
+
+button.icon:hover {
+  color: var(--cyan-primary);
+  background: var(--bg-slate);
+}
+
+input, select, textarea {
+  background-color: var(--bg-deep);
+  border: 1px solid var(--border-dim);
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  transition: all 0.2s;
+  width: 100%;
+}
+
+input:focus {
+  outline: none;
+  border-color: var(--cyan-primary);
+  box-shadow: 0 0 0 3px rgba(6, 182, 212, 0.15);
+}
+
+/* Layout Utilities */
+.flex-center { display: flex; align-items: center; justify-content: center; }
+.space-between { display: flex; align-items: center; justify-content: space-between; }
+
+/* Status Badges */
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.6rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.badge-success { background: rgba(34, 197, 94, 0.1); color: #4ade80; border: 1px solid rgba(34, 197, 94, 0.2); }
+.badge-warning { background: rgba(245, 158, 11, 0.1); color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.2); }
+.badge-error { background: rgba(220, 38, 38, 0.1); color: #f87171; border: 1px solid rgba(220, 38, 38, 0.2); }
+.badge-info { background: rgba(6, 182, 212, 0.1); color: #67e8f9; border: 1px solid rgba(6, 182, 212, 0.2); }
+
+@keyframes pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.4; }
+  100% { opacity: 1; }
+}
+
+/* Auth Gateway Specifics */
+.auth-gateway input:focus {
+  background-color: rgba(6, 182, 212, 0.05);
+}
+
+.auth-gateway button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  filter: grayscale(1);
+}
+
+.auth-info-panel::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('../../../brain/76ff0942-4a09-444c-94a6-eebfc44d3cd3/command_center_bg_1773757247196.png');
+  background-size: cover;
+  background-position: center;
+  opacity: 0.2;
+  z-index: 0;
+  pointer-events: none;
+}

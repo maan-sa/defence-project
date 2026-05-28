@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secure Messaging — Live Workflow Visualizer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #050b18;
+  --surface: #0d1b2e;
+  --card: #101f35;
+  --border: #1e3050;
+  --primary: #3b82f6;
+  --primary-glow: rgba(59,130,246,0.25);
+  --success: #10b981;
+  --success-glow: rgba(16,185,129,0.2);
+  --warning: #f59e0b;
+  --warning-glow: rgba(245,158,11,0.2);
+  --danger: #ef4444;
+  --danger-glow: rgba(239,68,68,0.2);
+  --purple: #8b5cf6;
+  --cyan: #06b6d4;
+  --text: #e2e8f0;
+  --muted: #64748b;
+  --mono: 'JetBrains Mono', monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;overflow-x:hidden}
+
+/* ── HERO ── */
+.hero{text-align:center;padding:4rem 2rem 3rem;position:relative;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 0%,rgba(59,130,246,0.15),transparent);pointer-events:none}
+.hero-badge{display:inline-flex;align-items:center;gap:.5rem;background:rgba(59,130,246,0.12);border:1px solid rgba(59,130,246,0.3);color:var(--primary);padding:.35rem 1rem;border-radius:9999px;font-size:.75rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin-bottom:1.5rem}
+.hero-badge span{width:6px;height:6px;background:var(--success);border-radius:50%;animation:pulse 1.5s infinite}
+h1{font-size:clamp(2rem,5vw,3.5rem);font-weight:900;line-height:1.1;background:linear-gradient(135deg,#60a5fa,#a78bfa,#34d399);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:1rem}
+.hero p{color:var(--muted);font-size:1.05rem;max-width:600px;margin:0 auto 2rem}
+.base-url{display:inline-block;background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:.5rem 1.2rem;font-family:var(--mono);font-size:.9rem;color:var(--cyan)}
+
+/* ── LAYOUT ── */
+.main{max-width:1100px;margin:0 auto;padding:0 1.5rem 6rem}
+
+/* ── TIMELINE ── */
+.timeline{position:relative;padding-left:2.5rem}
+.timeline::before{content:'';position:absolute;left:.75rem;top:0;bottom:0;width:2px;background:linear-gradient(to bottom,var(--primary),var(--purple),var(--success),var(--warning),var(--danger));opacity:.4}
+
+/* ── STEP NODE ── */
+.step-node{position:relative;margin-bottom:2.5rem;opacity:0;transform:translateY(30px);transition:opacity .6s,transform .6s}
+.step-node.visible{opacity:1;transform:translateY(0)}
+.step-dot{position:absolute;left:-2rem;top:1.6rem;width:1.25rem;height:1.25rem;border-radius:50%;border:2px solid;display:flex;align-items:center;justify-content:center;font-size:.6rem;font-weight:700;background:var(--bg)}
+
+/* ── STEP CARD ── */
+.step-card{background:var(--card);border:1px solid var(--border);border-radius:16px;overflow:hidden;transition:box-shadow .3s,border-color .3s}
+.step-card:hover{box-shadow:0 0 40px rgba(59,130,246,.15);border-color:rgba(59,130,246,.4)}
+.step-header{padding:1.25rem 1.5rem;display:flex;align-items:center;gap:1rem;cursor:pointer;user-select:none}
+.step-icon{width:42px;height:42px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
+.step-meta{flex:1}
+.step-num{font-size:.7rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;margin-bottom:.2rem}
+.step-title{font-size:1.1rem;font-weight:700}
+.step-subtitle{font-size:.82rem;color:var(--muted);margin-top:.15rem}
+.step-toggle{font-size:1.1rem;color:var(--muted);transition:transform .3s}
+.step-card.open .step-toggle{transform:rotate(180deg)}
+
+.step-body{max-height:0;overflow:hidden;transition:max-height .5s ease}
+.step-card.open .step-body{max-height:1800px}
+.step-inner{padding:0 1.5rem 1.5rem;border-top:1px solid var(--border)}
+
+/* ── COLOUR VARIANTS ── */
+.c-blue .step-dot{border-color:var(--primary);background:var(--primary-glow)}
+.c-blue .step-icon{background:var(--primary-glow);color:var(--primary)}
+.c-blue .step-num{color:var(--primary)}
+.c-blue .step-card:hover{border-color:rgba(59,130,246,.5)}
+
+.c-green .step-dot{border-color:var(--success);background:var(--success-glow)}
+.c-green .step-icon{background:var(--success-glow);color:var(--success)}
+.c-green .step-num{color:var(--success)}
+.c-green .step-card:hover{border-color:rgba(16,185,129,.5)}
+
+.c-purple .step-dot{border-color:var(--purple);background:rgba(139,92,246,.15)}
+.c-purple .step-icon{background:rgba(139,92,246,.15);color:var(--purple)}
+.c-purple .step-num{color:var(--purple)}
+
+.c-cyan .step-dot{border-color:var(--cyan);background:rgba(6,182,212,.15)}
+.c-cyan .step-icon{background:rgba(6,182,212,.15);color:var(--cyan)}
+.c-cyan .step-num{color:var(--cyan)}
+
+.c-yellow .step-dot{border-color:var(--warning);background:var(--warning-glow)}
+.c-yellow .step-icon{background:var(--warning-glow);color:var(--warning)}
+.c-yellow .step-num{color:var(--warning)}
+
+.c-red .step-dot{border-color:var(--danger);background:var(--danger-glow)}
+.c-red .step-icon{background:var(--danger-glow);color:var(--danger)}
+.c-red .step-num{color:var(--danger)}
+
+/* ── INFO ROW ── */
+.info-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.2rem}
+@media(max-width:640px){.info-row{grid-template-columns:1fr}}
+.info-box{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:1rem}
+.info-label{font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-bottom:.5rem}
+.info-value{font-family:var(--mono);font-size:.82rem;color:var(--text);line-height:1.6;word-break:break-all}
+
+/* ── TERMINAL ── */
+.terminal{background:#000;border:1px solid #1a2a1a;border-radius:10px;margin-top:1.2rem;overflow:hidden}
+.term-header{background:#0d1a0d;padding:.5rem 1rem;display:flex;align-items:center;gap:.5rem;border-bottom:1px solid #1a2a1a}
+.term-dot{width:10px;height:10px;border-radius:50%}
+.term-body{padding:1rem;font-family:var(--mono);font-size:.82rem;line-height:1.8}
+.t-label{color:#6a9955}
+.t-key{color:#9cdcfe}
+.t-val{color:#ce9178}
+.t-str{color:#4ec9b0}
+.t-num{color:#b5cea8}
+.t-err{color:#f48771}
+.t-ok{color:#4ec9b0}
+.t-dim{color:#555}
+.t-warn{color:#dcdcaa}
+.t-comment{color:#6a9955;font-style:italic}
+
+/* ── FLOW DIAGRAM ── */
+.flow{display:flex;align-items:center;gap:.5rem;margin-top:1.2rem;flex-wrap:wrap}
+.flow-node{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:.5rem .85rem;font-size:.8rem;text-align:center;white-space:nowrap}
+.flow-arrow{color:var(--muted);font-size:1rem}
+.flow-node.hi-blue{border-color:var(--primary);color:var(--primary);background:var(--primary-glow)}
+.flow-node.hi-green{border-color:var(--success);color:var(--success);background:var(--success-glow)}
+.flow-node.hi-red{border-color:var(--danger);color:var(--danger);background:var(--danger-glow)}
+.flow-node.hi-purple{border-color:var(--purple);color:var(--purple);background:rgba(139,92,246,.12)}
+.flow-node.hi-yellow{border-color:var(--warning);color:var(--warning);background:var(--warning-glow)}
+
+/* ── TAGS ── */
+.tag{display:inline-block;padding:.15rem .6rem;border-radius:4px;font-size:.7rem;font-weight:700;margin:.15rem}
+.tag-get{background:rgba(16,185,129,.15);color:var(--success);border:1px solid rgba(16,185,129,.3)}
+.tag-post{background:rgba(59,130,246,.15);color:var(--primary);border:1px solid rgba(59,130,246,.3)}
+.tag-role{background:rgba(245,158,11,.12);color:var(--warning);border:1px solid rgba(245,158,11,.3)}
+.tag-secure{background:rgba(139,92,246,.12);color:var(--purple);border:1px solid rgba(139,92,246,.3)}
+
+/* ── BADGES inside body ── */
+.feature-badge{display:inline-flex;align-items:center;gap:.35rem;padding:.25rem .7rem;border-radius:6px;font-size:.75rem;font-weight:600;margin:.2rem;background:rgba(255,255,255,.04);border:1px solid var(--border)}
+
+/* ── DESCRIPTION ── */
+.desc{color:#94a3b8;font-size:.9rem;line-height:1.7;margin-top:1rem}
+.desc strong{color:var(--text)}
+
+/* ── SECTION TITLE inside card ── */
+.sec-title{font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:1.2rem 0 .6rem;display:flex;align-items:center;gap:.5rem}
+.sec-title::after{content:'';flex:1;height:1px;background:var(--border)}
+
+/* ── LOG TABLE ── */
+.log-table{width:100%;border-collapse:collapse;font-family:var(--mono);font-size:.78rem;margin-top:.8rem}
+.log-table th{text-align:left;padding:.4rem .7rem;background:var(--surface);border-bottom:1px solid var(--border);color:var(--muted);font-size:.7rem;text-transform:uppercase;letter-spacing:.05em}
+.log-table td{padding:.45rem .7rem;border-bottom:1px solid rgba(30,48,80,.5);vertical-align:middle}
+.log-table tr:last-child td{border-bottom:none}
+.log-table tr:hover td{background:rgba(255,255,255,.025)}
+
+/* ── ANIMATIONS ── */
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.8)}}
+@keyframes slidein{from{transform:translateX(-10px);opacity:0}to{transform:none;opacity:1}}
+.anim-line{animation:slidein .4s ease both}
+.anim-line:nth-child(2){animation-delay:.1s}
+.anim-line:nth-child(3){animation-delay:.2s}
+.anim-line:nth-child(4){animation-delay:.3s}
+.anim-line:nth-child(5){animation-delay:.4s}
+.anim-line:nth-child(6){animation-delay:.5s}
+
+/* ── RESET WARNING ── */
+.danger-box{background:rgba(239,68,68,.07);border:1px solid rgba(239,68,68,.35);border-radius:10px;padding:1rem 1.25rem;margin-top:1.2rem}
+.danger-box .dbox-title{color:var(--danger);font-weight:700;font-size:.85rem;margin-bottom:.4rem}
+.danger-box ul{padding-left:1.2rem;color:#fca5a5;font-size:.85rem;line-height:1.8}
+
+/* ── E2EE VISUAL ── */
+.e2e-row{display:flex;align-items:stretch;gap:.75rem;margin-top:1rem;flex-wrap:wrap}
+.e2e-node{flex:1;min-width:140px;background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:.9rem;text-align:center;font-size:.78rem}
+.e2e-node .label{font-weight:700;margin-bottom:.4rem}
+.e2e-node .device-label{font-size:.65rem;color:var(--muted);margin-bottom:.5rem}
+.e2e-arrow{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.2rem;color:var(--muted);font-size:.75rem;padding:0 .25rem}
+.e2e-lock{font-size:1.4rem}
+.server-node{background:rgba(30,48,80,.5);border-color:var(--primary);flex:1.4}
+
+/* ── FOOTER ── */
+footer{text-align:center;padding:3rem 2rem;color:var(--muted);font-size:.82rem;border-top:1px solid var(--border)}
+
+/* ── PROGRESS BAR ── */
+#progress{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--primary),var(--purple));z-index:100;transition:width .1s}
+
+/* ── LIVE DEMO BUTTON ── */
+.demo-btn{display:inline-flex;align-items:center;gap:.5rem;background:linear-gradient(135deg,var(--primary),var(--purple));color:#fff;border:none;padding:.6rem 1.4rem;border-radius:8px;font-size:.85rem;font-weight:600;cursor:pointer;transition:opacity .2s,transform .2s;margin-top:1rem}
+.demo-btn:hover{opacity:.85;transform:translateY(-1px)}
+
+/* ── LIVE LOG ── */
+#live-log{background:#000;border:1px solid #1a2a1a;border-radius:10px;padding:1rem;font-family:var(--mono);font-size:.78rem;line-height:2;min-height:120px;max-height:260px;overflow-y:auto;margin-top:1rem}
+#live-log .log-entry{display:flex;gap:.75rem;animation:slidein .3s ease both}
+.log-time{color:var(--muted);flex-shrink:0}
+.log-evt{flex-shrink:0;min-width:175px}
+.log-msg{color:#a8b4c8}
+
+</style>
+</head>
+<body>
+
+<div id="progress"></div>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-badge"><span></span>Live Visualizer</div>
+  <h1>Secure Messaging<br>Workflow</h1>
+  <p>A complete walkthrough of every backend operation — from user registration to emergency security reset.</p>
+  <div class="base-url">Base URL: http://localhost:8080</div>
+</div>
+
+<div class="main">
+<div class="timeline">
+
+<!-- ══════════════════════════════════════════
+     STEP 1 — REGISTRATION
+══════════════════════════════════════════ -->
+<div class="step-node c-blue">
+  <div class="step-dot">1</div>
+  <div class="step-card">
+    <div class="step-header" onclick="toggle(this)">
+      <div class="step-icon">👤</div>
+      <div class="step-meta">
+        <div class="step-num">Step 1 · Registration</div>
+        <div class="step-title">User Account Creation</div>
+        <div class="step-subtitle">Two users registered: COMMANDER (admin) and SOLDIER (user)</div>
+      </div>
+      <span class="step-toggle">▾</span>
+    </div>
+    <div class="step-body">
+    <div class="step-inner">
+      <p class="desc">The first action in the lifecycle. Users are assigned a <strong>role</strong> (COMMANDER or SOLDIER). Passwords are immediately hashed with <strong>BCrypt</strong> before storage — the plain-text password is never saved. A JWT is returned upon successful registration.</p>
+
+      <div class="sec-title">API Endpoint</div>
+      <div style="display:flex;gap:.5rem;align-items:center;flex-wrap:wrap">
+        <span class="tag tag-post">POST</span>
+        <code style="font-family:var(--mono);font-size:.85rem;color:var(--cyan)">/api/auth/register</code>
+        <span class="tag tag-role">No Auth Required</span>
+      </div>
+
+      <div class="sec-title">Register Commander</div>
+      <div class="terminal">
+        <div class="term-header"><div class="term-dot" style="background:#ff5f57"></div><div class="term-dot" style="background:#ffbd2e"></div><div class="term-dot" style="background:#28c940"></div><span style="color:#666;font-size:.75rem;margin-left:.5rem">POST /api/auth/register</span></div>
+        <div class="term-body anim-line">
+          <span class="t-dim">// REQUEST BODY</span><br>
+          <span class="t-label">{</span><br>
+          &nbsp;&nbsp;<span class="t-key">"username"</span>: <span class="t-val">"commander1"</span>,<br>
+          &nbsp;&nbsp;<span class="t-key">"password"</span>: <span class="t-val">"password123"</span>,<br>
+          &nbsp;&nbsp;<span class="t-key">"role"</span>: <span class="t-val">"COMMANDER"</span><br>
+          <span class="t-label">}</span>
+        </div>
+      </div>
+
+      <div class="terminal" style="margin-top:.75rem">
+        <div class="term-header"><span style="color:#666;font-size:.75rem">RESPONSE 200 OK</span></div>
+        <div class="term-body">
+          <span class="t-label">{</span><br>
+          &nbsp;&nbsp;<span class="t-key">"token"</span>: <span class="t-val">"eyJhbGciOiJIUzUxMiJ9.eyJ1c2VySWQiOjEsInVzZXJuYW1lIjoiY29tbWFuZGVyMSIsInJvbGUiOiJDT01NQU5ERVIifQ..."</span>,<br>
+          &nbsp;&nbsp;<span class="t-key">"userId"</span>: <span class="t-num">1</span>,<br>
+          &nbsp;&nbsp;<span class="t-key">"role"</span>: <span class="t-val">"COMMANDER"</span>,<br>
+          &nbsp;&nbsp;<span class="t-key">"locked"</span>: <span class="t-num">false</span>,<br>
+          &nbsp;&nbsp;<span class="t-key">"requiresKeyRegeneration"</span>: <span class="t-num">false</span><br>
+          <span class="t-label">}</span>
+        </div>
+      </div>
+
+      <div class="sec-title">Backend Flow</div>
+      <div class="flow">
+        <div class="flow-node">Client Request</div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node hi-blue">Username Uniqueness Check</div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node">BCrypt Hash Password</div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node hi-green">Save to DB</div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node hi-purple">Issue JWT + Audit Log</div>
+      </div>
+
+      <div class="sec-title">Audit Log Written</div>
+      <table class="log-table">
+        <tr><th>EventType</th><th>Description</th></tr>
+        <tr><td><span style="color:var(--success)">LOGIN_SUCCESS</span></td><td>User registered: commander1</td></tr>
+        <tr><td><span style="color:var(--success)">LOGIN_SUCCESS</span></td><td>User registered: soldier1</td></tr>
+      </table>
+    </div>
+    </div>
+  </div>
+</div><!-- /step 1 -->
+
+
+<!-- ══════════════════════════════════════════
+     STEP 2 — LOGIN / JWT
+══════════════════════════════════════════ -->
+<div class="step-node c-purple">
+  <div class="step-dot">2</div>
+  <div class="step-card">
+    <div class="step-header" onclick="toggle(this)">
+      <div class="step-icon">🔑</div>
+      <div class="step-meta">
+        <div class="step-num">Step 2 · Authentication</div>
+        <div class="step-title">Login & JWT Token Issuance</div>
+        <div class="step-subtitle">Credentials verified → signed JWT passport issued</div>
+      </div>
+      <span class="step-toggle">▾</span>
+    </div>
+    <div class="step-body">
+    <div class="step-inner">
+      <p class="desc">The server verifies the username exists, checks if the account is <strong>locked</strong>, then validates the BCrypt hash. On success it mints a <strong>JWT (HS512)</strong> containing <code style="font-family:var(--mono)">userId</code>, <code style="font-family:var(--mono)">username</code>, and <code style="font-family:var(--mono)">role</code>. This token must be sent as <code style="font-family:var(--mono)">Authorization: Bearer &lt;token&gt;</code> on every subsequent request.</p>
+
+      <div class="sec-title">API Endpoint</div>
+      <div style="display:flex;gap:.5rem;align-items:center;flex-wrap:wrap">
+        <span class="tag tag-post">POST</span>
+        <code style="font-family:var(--mono);font-size:.85rem;color:var(--cyan)">/api/auth/login</code>
+        <span class="tag tag-role">No Auth Required</span>
+      </div>
+
+      <div class="terminal">
+        <div class="term-header"><span style="color:#666;font-size:.75rem">POST /api/auth/login</span></div>
+        <div class="term-body">
+          <span class="t-dim">// Login as soldier1</span><br>
+          <span class="t-label">{</span> <span class="t-key">"username"</span>: <span class="t-val">"soldier1"</span>, <span class="t-key">"password"</span>: <span class="t-val">"password123"</span> <span class="t-label">}</span>
+        </div>
+      </div>
+
+      <div class="sec-title">JWT Structure (decoded)</div>
+      <div class="info-row">
+        <div class="info-box">
+          <div class="info-label">Header</div>
+          <div class="info-value" style="color:var(--danger)">{ "alg": "HS512", "typ": "JWT" }</div>
+        </div>
+        <div class="info-box">
+          <div class="info-label">Payload (Claims)</div>
+          <div class="info-value" style="color:var(--warning)">{ "userId": 2, "username": "soldier1", "role": "SOLDIER", "tokenVersion": 1 }</div>
+        </div>
+      </div>
+
+      <div class="sec-title">Security Checks</div>
+      <div class="flow" style="flex-direction:column;align-items:flex-start;gap:.5rem">
+        <div style="display:flex;align-items:center;gap:.75rem"><span style="color:var(--success);font-size:1.1rem">✔</span><span style="font-size:.85rem">Username must exist in database</span></div>
+        <div style="display:flex;align-items:center;gap:.75rem"><span style="color:var(--success);font-size:1.1rem">✔</span><span style="font-size:.85rem">Account must NOT be locked (<code style="font-family:var(--mono)">user.isLocked() == false</code>)</span></div>
+        <div style="display:flex;align-items:center;gap:.75rem"><span style="color:var(--success);font-size:1.1rem">✔</span><span style="font-size:.85rem">BCrypt hash must match (<code style="font-family:var(--mono)">passwordEncoder.matches()</code>)</span></div>
+        <div style="display:flex;align-items:center;gap:.75rem"><span style="color:var(--danger);font-size:1.1rem">✘</span><span style="font-size:.85rem;color:#fca5a5">≥5 failures in 10 min → account auto-locked (AuditService)</span></div>
+      </div>
+    </div>
+    </div>
+  </div>
+</div><!-- /step 2 -->
+
+
+<!-- ══════════════════════════════════════════
+     STEP 3 — KEY EXCHANGE
+══════════════════════════════════════════ -->
+<div class="step-node c-green">
+  <div class="step-dot">3</div>
+  <div class="step-card">
+    <div class="step-header" onclick="toggle(this)">
+      <div class="step-icon">🔐</div>
+      <div class="step-meta">
+        <div class="step-num">Step 3 · Identity & Key Exchange</div>
+        <div class="step-title">RSA Public Key Registration</div>
+        <div class="step-subtitle">E2EE setup — server stores public key only, never private key</div>
+      </div>
+      <span class="step-toggle">▾</span>
+    </div>
+    <div class="step-body">
+    <div class="step-inner">
+      <p class="desc">Before any secure message can be sent, each user uploads their <strong>RSA-2048 Public Key</strong>. The private key <em>never</em> leaves the user's device. This is the foundation of <strong>End-to-End Encryption (E2EE)</strong>.</p>
+
+      <div class="sec-title">Endpoints</div>
+      <div style="display:flex;gap:.5rem;flex-wrap:wrap;align-items:center">
+        <span class="tag tag-post">POST</span>
+        <code style="font-family:var(--mono);font-size:.85rem;color:var(--cyan)">/api/users/public-key</code>
+        <span style="color:var(--muted);margin:0 .5rem">·</span>
+        <span class="tag tag-get">GET</span>
+        <code style="font-family:var(--mono);font-size:.85rem;color:var(--cyan)">/api/users/list</code>
+        <span class="tag tag-secure">Bearer Token Required</span>
+      </div>
+
+      <div class="terminal" style="margin-top:1rem">
+        <div class="term-header"><span style="color:#666;font-size:.75rem">POST /api/users/public-key</span></div>
+        <div class="term-body">
+          <span class="t-label">{</span><br>
+          &nbsp;&nbsp;<span class="t-key">"publicKey"</span>: <span class="t-val">"MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA..."</span><br>
+          <span class="t-label">}</span><br><br>
+          <span class="t-comment">// ✔ 200 OK — Public key saved to user record</span>
+        </div>
+      </div>
+
+      <div class="sec-title">E2EE Architecture</div>
+      <div class="e2e-row">
+        <div class="e2e-node" style="border-color:var(--primary)">
+          <div class="device-label">📱 Soldier1's Device</div>
+          <div class="label" style="color:var(--primary)">Key Pair Generated</div>
+          <div style="margin-top:.5rem;font-size:.7rem">🔓 Public Key → Server<br><span style="color:var(--danger)">🔒 Private Key stays here</span></div>
+        </div>
+        <div class="e2e-arrow">→<br><span style="font-size:.65rem;color:var(--success)">Public<br>Key</span></div>
+        <div class="e2e-node server-node">
+          <div class="device-label">☁️ Backend Server</div>
+          <div class="label" style="color:var(--cyan)">Key Registry</div>
+          <div style="margin-top:.5rem;font-size:.7rem">Stores: <span style="color:var(--success)">Public Keys only</span><br><span style="color:var(--muted)">Cannot decrypt messages</span></div>
+        </div>
+        <div class="e2e-arrow">←<br><span style="font-size:.65rem;color:var(--purple)">Fetch<br>Key</span></div>
+        <div class="e2e-node" style="border-color:var(--purple)">
+          <div class="device-label">📱 Soldier2's Device</div>
+          <div class="label" style="color:var(--purple)">Fetches Soldier1's</div>
+          <div style="margin-top:.5rem;font-size:.7rem">Uses it to encrypt<br>reply messages</div>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>
+</div><!-- /step 3 -->
+
+
+<!-- ══════════════════════════════════════════
+     STEP 4 — SEND ENCRYPTED MESSAGE
+══════════════════════════════════════════ -->
+<div class="step-node c-cyan">
+  <div class="step-dot">4</div>
+  <div class="step-card">
+    <div class="step-header" onclick="toggle(this)">
+      <div class="step-icon">📨</div>
+      <div class="step-meta">
+        <div class="step-num">Step 4 · Secure Messaging</div>
+        <div class="step-title">Send Encrypted Signed Message</div>
+        <div class="step-subtitle">Nonce + timestamp + base64 validation · replay & integrity checks</div>
+      </div>
+      <span class="step-toggle">▾</span>
+    </div>
+    <div class="step-body">
+    <div class="step-inner">
+      <p class="desc">The sender encrypts the plaintext message locally with the receiver's Public Key, then signs it with their Private Key. The server <strong>never sees the plaintext</strong>. The backend runs 4 validation checks before storing the message.</p>
+
+      <div class="sec-title">API Endpoint</div>
+      <div style="display:flex;gap:.5rem;align-items:center;flex-wrap:wrap">
+        <span class="tag tag-post">POST</span>
+        <code style="font-family:var(--mono);font-size:.85rem;color:var(--cyan)">/api/messages</code>
+        <span class="tag tag-secure">Bearer Token Required</span>
+      </div>
+
+      <div class="terminal" style="margin-top:1rem">
+        <div class="term-header"><span style="color:#666;font-size:.75rem">POST /api/messages</span></div>
+        <div class="term-body">
+<span class="t-label">{</span><br>
+&nbsp;&nbsp;<span class="t-key">"messageId"</span>: <span class="t-val">"msg-uuid-a1b2c3d4"</span>,<br>
+&nbsp;&nbsp;<span class="t-key">"receiverId"</span>: <span class="t-num">1</span>,<br>
+&nbsp;&nbsp;<span class="t-key">"encryptedContent"</span>: <span class="t-val">"SGVsbG8gV29ybGQh..."</span>, <span class="t-comment">// Base64 ciphertext</span><br>
+&nbsp;&nbsp;<span class="t-key">"signature"</span>: <span class="t-val">"SignedHashOfContent"</span>,<br>
+&nbsp;&nbsp;<span class="t-key">"timestamp"</span>: <span class="t-num">1741275283000</span>, <span class="t-comment">// epoch ms</span><br>
+&nbsp;&nbsp;<span class="t-key">"nonce"</span>: <span class="t-val">"abc-xyz-987"</span>,<br>
+&nbsp;&nbsp;<span class="t-key">"lifetimeMinutes"</span>: <span class="t-num">60</span> <span class="t-comment">// optional self-destruct</span><br>
+<span class="t-label">}</span>
+        </div>
+      </div>
+
+      <div class="sec-title">Backend Validation Pipeline (MessageService)</div>
+      <div class="flow" style="flex-direction:column;align-items:flex-start;gap:.5rem">
+        <div style="display:flex;align-items:center;gap:.75rem">
+          <span class="flow-node hi-yellow" style="min-width:32px;text-align:center">1</span>
+          <span style="font-size:.85rem"><strong>Nonce Uniqueness</strong> — <code style="font-family:var(--mono)">messageRepository.existsByNonce()</code> → reject duplicates</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.75rem">
+          <span class="flow-node hi-yellow" style="min-width:32px;text-align:center">2</span>
+          <span style="font-size:.85rem"><strong>Timestamp Window</strong> — must be within ±5 minutes of server time (configurable)</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.75rem">
+          <span class="flow-node hi-yellow" style="min-width:32px;text-align:center">3</span>
+          <span style="font-size:.85rem"><strong>Base64 Validation</strong> — <code style="font-family:var(--mono)">encryptedContent</code> must be valid Base64</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.75rem">
+          <span class="flow-node hi-red" style="min-width:32px;text-align:center">4</span>
+          <span style="font-size:.85rem"><strong>Replay Attack Check</strong> — <code style="font-family:var(--mono)">existsByMessageId()</code> → duplicate ID = replay attack logged</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.75rem">
+          <span class="flow-node hi-green" style="min-width:32px;text-align:center">5</span>
+          <span style="font-size:.85rem"><strong>Key Revocation Check</strong> — sender's key must not be revoked</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:.75rem">
+          <span class="flow-node hi-blue" style="min-width:32px;text-align:center">6</span>
+          <span style="font-size:.85rem"><strong>Self-Destruct Timer</strong> — if <code style="font-family:var(--mono)">lifetimeMinutes &gt; 0</code>, sets <code style="font-family:var(--mono)">expirationTime</code></span>
+        </div>
+      </div>
+
+      <div class="terminal" style="margin-top:1rem">
+        <div class="term-header"><span style="color:#666;font-size:.75rem">🚨 REPLAY ATTACK — 409 Conflict</span></div>
+        <div class="term-body">
+          <span class="t-comment">// Attacker tries to resend msg-uuid-a1b2c3d4...</span><br>
+          <span class="t-err">"Message rejected: duplicate messageId (replay attack detected)"</span><br>
+          <span class="t-comment">// AuditLog: SIGNATURE_VERIFICATION_FAILED logged for sender</span><br>
+          <span class="t-comment">// If ≥3 violations in 10min → UNAUTHORIZED_ACCESS security alert raised</span>
+        </div>
+      </div>
+    </div>
+    </div>
+  </div>
+</div><!-- /step 4 -->
+
+
+<!-- ══════════════════════════════════════════
+     STEP 5 — INBOX / OUTBOX
+══════════════════════════════════════════ -->
+<div class="step-node c-green">
+  <div class="step-dot">5</div>
+  <div class="step-card">
+    <div class="step-header" onclick="toggle(this)">
+      <div class="step-icon">📬</div>
+      <div class="step-meta">
+        <div class="step-num">Step 5 · Message Retrieval</div>
+        <div class="step-title">Check Inbox & Outbox</div>
+        <div class="step-subtitle">Double-Blind: server returns encrypted blobs it cannot read</div>
+      </div>
+      <span class="step-toggle">▾</span>
+    </div>
+    <div class="step-body">
+    <div class="step-inner">
+      <p class="desc">The receiver fetches their inbox and gets the <strong>encrypted blob</strong>. They decrypt it locally with their <strong>Private Key</strong>. The server acts only as a courier — it sees ciphertext, never plaintext. Messages are also <strong>auto-marked as READ</strong> when fetched from inbox.</p>
+
+      <div class="sec-title">Endpoints</div>
+      <div style="display:flex;gap:.75rem;flex-wrap:wrap">
+        <div><span class="tag tag-get">GET</span> <code style="font-family:var(--mono);font-size:.82rem;color:var(--cyan)">/api/messages/inbox</code></div>
+        <div><span class="tag tag-get">GET</span> <code style="font-family:var(--mono);font-size:.82rem;color:var(--cyan)">/api/messages/outbox</code></div>
+      </div>
+
+      <div class="terminal" style="margin-top:1rem">
+        <div class="term-header"><span style="color:#666;font-size:.75rem">GET /api/messages/inbox — Response</span></div>
+        <div class="term-body">
+<span class="t-label">[{</span><br>
+&nbsp;&nbsp;<span class="t-key">"messageId"</span>: <span class="t-val">"msg-uuid-a1b2c3d4"</span>,<br>
+&nbsp;&nbsp;<span class="t-key">"encryptedContent"</span>: <span class="t-val">"SGVsbG8gV29ybGQh..."</span>, <span class="t-comment">// ← server cannot decrypt this</span><br>
+&nbsp;&nbsp;<span class="t-key">"signature"</span>: <span class="t-val">"SignedHashOfContent"</span>,<br>
+&nbsp;&nbsp;<span class="t-key">"status"</span>: <span class="t-val">"READ"</span>,<br>
+&nbsp;&nbsp;<span class="t-key">"expirationTime"</span>: <span class="t-val">"2026-03-06T22:15:00"</span><br>
+<span class="t-label">}]</span>
+        </div>
+      </div>
+
+      <div class="sec-title">Self-Destruct Scheduler</div>
+      <div class="flow">
+        <div class="flow-node">@Scheduled every 60s</div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node hi-yellow">Find expired messages</div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node hi-red">Wipe encryptedContent + signature</div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node">Set status = EXPIRED</div>
+      </div>
+
+      <div class="sec-title">Message Statuses</div>
+      <div style="display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.5rem">
+        <span class="feature-badge" style="color:var(--primary)">📦 DELIVERED</span>
+        <span class="feature-badge" style="color:var(--success)">✔ READ</span>
+        <span class="feature-badge" style="color:var(--danger)">💀 EXPIRED</span>
+      </div>
+    </div>
+    </div>
+  </div>
+</div><!-- /step 5 -->
+
+
+<!-- ══════════════════════════════════════════
+     STEP 6 — AUDIT LOGS
+══════════════════════════════════════════ -->
+<div class="step-node c-yellow">
+  <div class="step-dot">6</div>
+  <div class="step-card">
+    <div class="step-header" onclick="toggle(this)">
+      <div class="step-icon">📋</div>
+      <div class="step-meta">
+        <div class="step-num">Step 6 · Security & Audit</div>
+        <div class="step-title">Black Box Audit Log Viewer</div>
+        <div class="step-subtitle">COMMANDER-only · every system event is recorded immutably</div>
+      </div>
+      <span class="step-toggle">▾</span>
+    </div>
+    <div class="step-body">
+    <div class="step-inner">
+      <p class="desc">A <strong>COMMANDER</strong> role user can view the full system audit trail. The log records who did what and when — without revealing message content (since the server never had it). This provides <strong>accountability without breaking privacy</strong>.</p>
+
+      <div class="sec-title">API Endpoint</div>
+      <div style="display:flex;gap:.5rem;align-items:center;flex-wrap:wrap">
+        <span class="tag tag-get">GET</span>
+        <code style="font-family:var(--mono);font-size:.85rem;color:var(--cyan)">/api/logs</code>
+        <span class="tag tag-role">COMMANDER Only</span>
+      </div>
+
+      <div class="sec-title">Sample Audit Log (simulated)</div>
+      <button class="demo-btn" onclick="runDemo()">▶ Play Live Simulation</button>
+      <div id="live-log">
+        <div style="color:var(--muted);font-size:.8rem">Click ▶ Play Live Simulation to see the log populate...</div>
+      </div>
+
+      <div class="sec-title">All Event Types</div>
+      <table class="log-table">
+        <tr><th>EventType</th><th>Triggered By</th><th>Role</th></tr>
+        <tr><td><span style="color:var(--success)">LOGIN_SUCCESS</span></td><td>Successful login or registration</td><td>Any</td></tr>
+        <tr><td><span style="color:var(--danger)">LOGIN_FAILURE</span></td><td>Wrong password or unknown user</td><td>Any</td></tr>
+        <tr><td><span style="color:var(--cyan)">MESSAGE_SENT</span></td><td>Encrypted message stored</td><td>Any</td></tr>
+        <tr><td><span style="color:var(--primary)">MESSAGE_RECEIVED</span></td><td>Inbox fetched, message marked read</td><td>Any</td></tr>
+        <tr><td><span style="color:var(--danger)">SIGNATURE_VERIFICATION_FAILED</span></td><td>Replay / bad nonce / bad timestamp / bad Base64</td><td>Any</td></tr>
+        <tr><td><span style="color:var(--warning)">UNAUTHORIZED_ACCESS</span></td><td>Security threshold exceeded, account locked</td><td>System</td></tr>
+        <tr><td><span style="color:var(--purple)">SECURITY_RESET</span></td><td>Emergency reset executed</td><td>COMMANDER</td></tr>
+      </table>
+    </div>
+    </div>
+  </div>
+</div><!-- /step 6 -->
+
+
+<!-- ══════════════════════════════════════════
+     STEP 7 — SECURITY RESET
+══════════════════════════════════════════ -->
+<div class="step-node c-red">
+  <div class="step-dot">7</div>
+  <div class="step-card">
+    <div class="step-header" onclick="toggle(this)">
+      <div class="step-icon">🚨</div>
+      <div class="step-meta">
+        <div class="step-num">Step 7 · Emergency Reset</div>
+        <div class="step-title">Security Reset — Full System Purge</div>
+        <div class="step-subtitle">COMMANDER-only · invalidates all JWTs, revokes keys, wipes messages</div>
+      </div>
+      <span class="step-toggle">▾</span>
+    </div>
+    <div class="step-body">
+    <div class="step-inner">
+      <p class="desc">In the event of a suspected breach, the COMMANDER can trigger an <strong>Emergency Security Reset</strong>. This is a nuclear option that instantly invalidates the entire system state.</p>
+
+      <div class="sec-title">API Endpoint</div>
+      <div style="display:flex;gap:.5rem;align-items:center;flex-wrap:wrap">
+        <span class="tag tag-post">POST</span>
+        <code style="font-family:var(--mono);font-size:.85rem;color:var(--cyan)">/api/admin/security-reset</code>
+        <span class="tag tag-role">COMMANDER Only</span>
+      </div>
+
+      <div class="danger-box">
+        <div class="dbox-title">⚠️ What this does (AdminService.performSecurityReset)</div>
+        <ul>
+          <li><strong>Step 1 — JWT Invalidation:</strong> <code style="font-family:var(--mono)">jwtUtil.invalidateAllTokens()</code> increments global token version. All existing tokens immediately rejected.</li>
+          <li><strong>Step 2 — Key Revocation:</strong> Every user's public key is wiped. <code style="font-family:var(--mono)">keyRevoked=true</code>, <code style="font-family:var(--mono)">requiresKeyRegeneration=true</code> set for all users.</li>
+          <li><strong>Step 3 — Message Wipe:</strong> <code style="font-family:var(--mono)">messageRepository.expireAllMessages()</code> — all active message content deleted.</li>
+          <li><strong>Step 4 — Audit:</strong> <code style="font-family:var(--mono)">SECURITY_RESET</code> event logged with count of affected users and messages.</li>
+        </ul>
+      </div>
+
+      <div class="terminal" style="margin-top:1rem">
+        <div class="term-header"><span style="color:#666;font-size:.75rem">POST /api/admin/security-reset — Response</span></div>
+        <div class="term-body">
+<span class="t-label">{</span><br>
+&nbsp;&nbsp;<span class="t-key">"message"</span>: <span class="t-val">"Security reset complete. All users must log in again and generate new key pairs."</span>,<br>
+&nbsp;&nbsp;<span class="t-key">"usersAffected"</span>: <span class="t-num">2</span>,<br>
+&nbsp;&nbsp;<span class="t-key">"messagesWiped"</span>: <span class="t-num">5</span><br>
+<span class="t-label">}</span>
+        </div>
+      </div>
+
+      <div class="sec-title">After Reset — Required Actions</div>
+      <div class="flow">
+        <div class="flow-node hi-red">All sessions expired</div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node">Re-login (new token)</div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node">Generate new RSA key pair</div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node">Upload new public key</div>
+        <div class="flow-arrow">→</div>
+        <div class="flow-node hi-green">Resume messaging</div>
+      </div>
+    </div>
+    </div>
+  </div>
+</div><!-- /step 7 -->
+
+</div><!-- /timeline -->
+</div><!-- /main -->
+
+<footer>
+  <p>© 2026 Secure Communication Simulation Platform — Academic Project Documentation</p>
+  <p style="margin-top:.4rem;color:#334155">Spring Boot · JWT (HS512) · BCrypt · RSA-2048 E2EE · PostgreSQL</p>
+</footer>
+
+<script>
+// ── Scroll reveal ──
+const nodes = document.querySelectorAll('.step-node');
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('visible'); });
+},{threshold:.1});
+nodes.forEach(n=>io.observe(n));
+
+// ── Progress bar ──
+window.addEventListener('scroll',()=>{
+  const pct = window.scrollY/(document.body.scrollHeight-window.innerHeight)*100;
+  document.getElementById('progress').style.width=pct+'%';
+});
+
+// ── Toggle cards ──
+function toggle(header){
+  const card=header.closest('.step-card');
+  card.classList.toggle('open');
+}
+
+// Open first two by default
+document.querySelectorAll('.step-card')[0].classList.add('open');
+
+// ── Live Log Simulation ──
+const logData=[
+  {time:'20:34:01',evt:'LOGIN_SUCCESS',color:'#10b981',msg:'User registered: commander1'},
+  {time:'20:34:12',evt:'LOGIN_SUCCESS',color:'#10b981',msg:'User registered: soldier1'},
+  {time:'20:34:45',evt:'LOGIN_SUCCESS',color:'#10b981',msg:'User logged in: soldier1 (IP: 192.168.1.10)'},
+  {time:'20:35:02',evt:'PUBLIC_KEY_UPDATED',color:'#06b6d4',msg:'soldier1 uploaded RSA-2048 public key'},
+  {time:'20:35:18',evt:'LOGIN_SUCCESS',color:'#10b981',msg:'User logged in: commander1'},
+  {time:'20:35:30',evt:'PUBLIC_KEY_UPDATED',color:'#06b6d4',msg:'commander1 uploaded RSA-2048 public key'},
+  {time:'20:36:04',evt:'MESSAGE_SENT',color:'#3b82f6',msg:'soldier1 → commander1 | msgId: msg-uuid-a1b2c3d4 (expires in 60 min)'},
+  {time:'20:36:20',evt:'MESSAGE_RECEIVED',color:'#8b5cf6',msg:'Message read: msg-uuid-a1b2c3d4 by commander1'},
+  {time:'20:37:05',evt:'SIGNATURE_VERIFICATION_FAILED',color:'#f59e0b',msg:'Duplicate nonce detected from soldier1 (replay attempt #1)'},
+  {time:'20:37:07',evt:'SIGNATURE_VERIFICATION_FAILED',color:'#f59e0b',msg:'Replay attack: duplicate messageId msg-uuid-a1b2c3d4'},
+  {time:'20:37:08',evt:'UNAUTHORIZED_ACCESS',color:'#ef4444',msg:'Security alert: multiple violations from soldier1 (3 in 10min)'},
+  {time:'20:40:00',evt:'LOGIN_FAILURE',color:'#ef4444',msg:'Failed login attempt for soldier2 (wrong password) — attempt 1/5'},
+  {time:'20:40:02',evt:'LOGIN_FAILURE',color:'#ef4444',msg:'Failed login attempt for soldier2 — attempt 5/5'},
+  {time:'20:40:02',evt:'UNAUTHORIZED_ACCESS',color:'#ef4444',msg:'Account LOCKED: soldier2 exceeded failed login threshold (5 in 10min)'},
+  {time:'20:45:00',evt:'SECURITY_RESET',color:'#a78bfa',msg:'Emergency reset by commander1 — 2 users affected, 5 messages wiped'},
+];
+
+let demoRunning=false;
+async function runDemo(){
+  if(demoRunning)return;
+  demoRunning=true;
+  const box=document.getElementById('live-log');
+  box.innerHTML='';
+  for(const entry of logData){
+    await delay(420);
+    const el=document.createElement('div');
+    el.className='log-entry';
+    el.innerHTML=`<span class="log-time">${entry.time}</span><span class="log-evt" style="color:${entry.color}">${entry.evt}</span><span class="log-msg">${entry.msg}</span>`;
+    box.appendChild(el);
+    box.scrollTop=box.scrollHeight;
+  }
+  demoRunning=false;
+}
+function delay(ms){return new Promise(r=>setTimeout(r,ms));}
+</script>
+</body>
+</html>

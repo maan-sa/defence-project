@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security Pipeline Visualization</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f4; padding: 20px; color: #333; }
+        .container { max-width: 800px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: #444; }
+        .section { margin-bottom: 20px; padding: 15px; border-left: 5px solid #007bff; background: #e9ecef; border-radius: 4px; }
+        .section h2 { margin-top: 0; color: #007bff; }
+        .param { margin-bottom: 10px; }
+        .param strong { display: inline-block; width: 150px; }
+        .arrow { text-align: center; font-size: 24px; color: #666; margin: 10px 0; }
+        .code { background: #333; color: #0f0; padding: 10px; font-family: monospace; border-radius: 4px; overflow-wrap: break-word; word-break: break-all; }
+        .info { background: #fff3cd; padding: 10px; border-left: 5px solid #ffecb5; margin-top: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Security Pipeline Visualization</h1>
+
+    <div class="section">
+        <h2>1. INPUT (Incoming Request)</h2>
+        <div class="param"><strong>Receiver ID:</strong> <span th:text="${receiverId}"></span></div>
+        <div class="param"><strong>Original Content:</strong> <span th:text="${content}"></span></div>
+        <div class="param"><strong>Lifetime (min):</strong> <span th:text="${lifetimeMinutes}"></span></div>
+    </div>
+
+    <div class="arrow">⬇️</div>
+
+    <div class="section">
+        <h2>2. PROCESSING STEPS (Internal Backend Variables)</h2>
+        <div class="param"><strong>Generate messageId:</strong> <span th:text="${messageId}"></span></div>
+        <div class="param"><strong>Generate nonce:</strong> <span th:text="${nonce}"></span></div>
+        <div class="param"><strong>Generate timestamp:</strong> <span th:text="${timestamp}"></span></div>
+        <br>
+        <div><em>Encryption Engine:</em> Encrypting message using receiver's public key...</div>
+        <div><em>Signature Engine:</em> Generating digital signature using sender's private key...</div>
+    </div>
+
+    <div class="arrow">⬇️</div>
+
+    <div class="section">
+        <h2>3. OUTPUT (Resulting Processed Data)</h2>
+        <div class="param"><strong>Message ID (UUID):</strong> <span th:text="${messageId}"></span></div>
+        <div class="param"><strong>Timestamp:</strong> <span th:text="${timestamp}"></span></div>
+        
+        <div class="param"><strong>Encrypted Payload:</strong></div>
+        <div class="code" th:text="${encryptedContent}"></div>
+        
+        <div class="param" style="margin-top: 10px;"><strong>Digital Signature:</strong></div>
+        <div class="code" th:text="${signature}"></div>
+    </div>
+
+    <div class="info">
+        <h3>Technical Specifications Applied:</h3>
+        <ul>
+            <li><strong>Encryption Algorithm:</strong> <span th:text="${encryptionAlgo}"></span></li>
+            <li><strong>Signature Algorithm:</strong> <span th:text="${signatureAlgo}"></span></li>
+            <li><strong>Hash Algorithm:</strong> <span th:text="${hashAlgo}"></span></li>
+        </ul>
+    </div>
+
+</div>
+
+</body>
+</html>
